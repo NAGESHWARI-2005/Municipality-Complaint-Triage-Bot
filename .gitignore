@@ -1,0 +1,31 @@
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Environment secrets — NEVER commit this
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Databases (generated at runtime)
+data/complaints.db
+data/*.db
+tests/test_complaints.db
+
+# Vector store index (generated at runtime)
+data/vectorstore/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor junk
+.DS_Store
+.vscode/
+*.swp
+
+# Pytest cache
+.pytest_cache/

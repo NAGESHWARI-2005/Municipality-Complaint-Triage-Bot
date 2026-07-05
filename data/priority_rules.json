@@ -1,0 +1,39 @@
+{
+  "default_priority": "Medium",
+  "priority_levels": ["Low", "Medium", "High", "Critical"],
+  "rules": [
+    {
+      "priority": "Critical",
+      "condition_keywords": ["open manhole", "electrocution", "live wire", "collapsed", "fire hazard", "gas leak", "animal bite", "bit a child", "bit someone", "child injured", "injury", "sewage overflow into home", "entering nearby homes", "entering homes", "safety hazard"],
+      "reason": "Immediate risk to life or safety"
+    },
+    {
+      "priority": "High",
+      "condition_keywords": ["no water supply", "contaminated water", "main road blocked", "large pothole", "sewage overflow", "school", "hospital"],
+      "reason": "Significant public impact or affects sensitive locations"
+    },
+    {
+      "priority": "Medium",
+      "condition_keywords": ["streetlight not working", "garbage not collected", "minor pothole", "drain blocked"],
+      "reason": "Standard civic issue, routine SLA applies"
+    },
+    {
+      "priority": "Low",
+      "condition_keywords": ["cosmetic", "paint faded", "sign board", "minor", "general inquiry"],
+      "reason": "Low impact, cosmetic, or informational"
+    }
+  ],
+  "category_priority_bias": {
+    "sewage": "High",
+    "stray_animals": "High",
+    "water_supply": "High",
+    "road_damage": "Medium",
+    "streetlight": "Medium",
+    "garbage": "Medium",
+    "illegal_construction": "Low",
+    "noise_pollution": "Low",
+    "other": "Medium"
+  },
+  "escalation_after_hours": 48,
+  "escalation_note": "If a ticket remains 'Open' past this many hours for High/Critical priority, auto-escalate to supervisor."
+}

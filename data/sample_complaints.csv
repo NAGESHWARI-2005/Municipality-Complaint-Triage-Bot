@@ -1,0 +1,11 @@
+complaint_id,citizen_name,complaint_text,expected_category,expected_priority
+1,Asha Rao,"The garbage bin near my street has not been collected for 5 days and is overflowing.",garbage,Medium
+2,Ramesh Iyer,"Streetlight outside house number 45 has not worked for 2 weeks, it's very dark at night.",streetlight,Medium
+3,Sunita Devi,"There is a huge pothole on the main road near the school, cars are swerving to avoid it.",road_damage,High
+4,Faizal Khan,"No water supply in our locality for the past 3 days.",water_supply,High
+5,Meena Kumari,"Sewage is overflowing onto the street and entering nearby homes.",sewage,Critical
+6,Ajay Singh,"A stray dog bit a child near the park entrance.",stray_animals,Critical
+7,Priya Nair,"Illegal construction is blocking the public footpath on 3rd cross street.",illegal_construction,Low
+8,Vikram Shah,"Loud construction noise every night past 11pm disturbing residents.",noise_pollution,Low
+9,Deepa Menon,"Manhole cover is missing near the bus stop, open manhole is a safety hazard.",sewage,Critical
+10,Karan Mehta,"General inquiry about how to apply for a new water connection.",other,Low

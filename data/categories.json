@@ -1,0 +1,49 @@
+{
+  "categories": [
+    {
+      "id": "garbage",
+      "label": "Garbage / Waste Management",
+      "keywords": ["garbage", "trash", "waste", "dustbin", "bin overflow", "littering", "dump", "not collected"]
+    },
+    {
+      "id": "streetlight",
+      "label": "Streetlight / Public Lighting",
+      "keywords": ["streetlight", "street light", "lamp post", "light not working", "dark street", "pole light"]
+    },
+    {
+      "id": "road_damage",
+      "label": "Road Damage / Potholes",
+      "keywords": ["pothole", "road damage", "broken road", "cracked road", "road repair", "speed breaker damaged"]
+    },
+    {
+      "id": "water_supply",
+      "label": "Water Supply",
+      "keywords": ["no water", "water supply", "water shortage", "pipeline leak", "contaminated water", "low pressure"]
+    },
+    {
+      "id": "sewage",
+      "label": "Sewage / Drainage",
+      "keywords": ["sewage", "drain", "drainage", "overflow", "manhole", "blocked drain", "foul smell"]
+    },
+    {
+      "id": "stray_animals",
+      "label": "Stray Animals",
+      "keywords": ["stray dog", "stray cattle", "stray animal", "animal bite", "dog menace"]
+    },
+    {
+      "id": "illegal_construction",
+      "label": "Illegal Construction / Encroachment",
+      "keywords": ["illegal construction", "encroachment", "unauthorized building", "footpath blocked"]
+    },
+    {
+      "id": "noise_pollution",
+      "label": "Noise Pollution",
+      "keywords": ["noise", "loudspeaker", "loud music", "construction noise"]
+    },
+    {
+      "id": "other",
+      "label": "Other / Uncategorized",
+      "keywords": []
+    }
+  ]
+}

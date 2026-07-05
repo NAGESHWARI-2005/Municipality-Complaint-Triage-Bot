@@ -1,0 +1,58 @@
+{
+  "routes": [
+    {
+      "category": "garbage",
+      "department": "Solid Waste Management Department",
+      "contact_email": "swm-dept@municipality.gov",
+      "sla_hours": 48
+    },
+    {
+      "category": "streetlight",
+      "department": "Electrical / Public Lighting Department",
+      "contact_email": "electrical-dept@municipality.gov",
+      "sla_hours": 72
+    },
+    {
+      "category": "road_damage",
+      "department": "Roads & Infrastructure Department",
+      "contact_email": "roads-dept@municipality.gov",
+      "sla_hours": 120
+    },
+    {
+      "category": "water_supply",
+      "department": "Water Supply Department",
+      "contact_email": "water-dept@municipality.gov",
+      "sla_hours": 24
+    },
+    {
+      "category": "sewage",
+      "department": "Sewage & Drainage Department",
+      "contact_email": "sewage-dept@municipality.gov",
+      "sla_hours": 24
+    },
+    {
+      "category": "stray_animals",
+      "department": "Animal Control Department",
+      "contact_email": "animal-control@municipality.gov",
+      "sla_hours": 24
+    },
+    {
+      "category": "illegal_construction",
+      "department": "Town Planning Department",
+      "contact_email": "town-planning@municipality.gov",
+      "sla_hours": 168
+    },
+    {
+      "category": "noise_pollution",
+      "department": "Pollution Control Department",
+      "contact_email": "pollution-control@municipality.gov",
+      "sla_hours": 72
+    },
+    {
+      "category": "other",
+      "department": "General Grievance Cell",
+      "contact_email": "grievance-cell@municipality.gov",
+      "sla_hours": 96
+    }
+  ]
+}

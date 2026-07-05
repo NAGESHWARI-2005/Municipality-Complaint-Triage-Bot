@@ -1,0 +1,24 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.6
+pydantic>=2.9.2
+sqlalchemy>=2.0.35
+python-dotenv>=1.0.1
+streamlit>=1.38.0
+requests>=2.32.3
+
+# LangChain + RAG
+langchain>=0.3.4
+langchain-community>=0.3.3
+langchain-openai>=0.2.3
+langchain-text-splitters>=0.3.0
+faiss-cpu>=1.8.0
+chromadb>=0.5.15
+tiktoken>=0.8.0
+
+# Parsing
+pypdf>=5.0.1
+unstructured>=0.15.13
+
+# Testing
+pytest>=8.3.3
+httpx>=0.27.2
